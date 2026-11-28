@@ -5,9 +5,7 @@ keeping local Markdown memos, finishing long-page captures, copying visible
 screen text, tidying the menu bar, presenting and recording product demos, and
 running optional local actions through Shortcuts, MCP, or CLI.
 
-Every feature is currently free to use. Waindow becomes a paid app on
-**December 1, 2026** (future pricing and license terms have not yet been
-announced). The current `1.12.0` build requires no account, product key, or
+Every feature is free to use. Waindow requires no account, product key, or
 subscription.
 
 ## Download
@@ -93,8 +91,7 @@ Never disable Gatekeeper.
 
 ## Privacy and product boundary
 
-Waindow is currently free to use and transitions to a paid app on December 1,
-2026. The current `1.12.0` build has no account, payment, subscription, trial,
+Waindow is free to use. It has no account, payment, subscription, trial,
 product key, usage limit, advertising, or app telemetry. It does not include an
 AI model, voice transcription, AI-session monitoring, terminal monitoring, or
 work-progress alerts. Memos and preferences stay local on the Mac. Hidden Menu
