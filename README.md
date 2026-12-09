@@ -42,6 +42,7 @@ before installing if you prefer.
 - Show whole-Mac CPU or memory activity in the four-tile menu-bar icon, and inspect live per-app CPU (≥ 1%) and memory (≥ 200 MB) usage while Mac Status is open.
 - Open the complete menu with one menu-bar click, or double-click for shortcut-aware Quick Panel search.
 - Point, spotlight, annotate, and restore a live presentation session without recording it.
+- Record online meetings, microphone, or Mac audio locally with Meeting Notes (`Control–Option–Command–R` / `Control–Option–Command–K`), follow along with word-synced playback, and optionally run user-installed local models on device without automatic cloud uploads.
 - Record a display, app, window, or region into a recoverable local Studio project.
 - Trim, split, reframe, enhance pointer movement, and export MP4 or short GIF files locally.
 - Run bounded local actions from Shortcuts, compatible MCP clients, or CLI.
@@ -72,9 +73,9 @@ of usage.
 
 - macOS 13.1 or later
 - Apple Silicon or Intel Mac
-- Current release: Waindow 1.12.0 (130)
-- ZIP size: 8.13 MB (8,127,116 bytes)
-- SHA-256: `1c4f05bda3e483bd1878f53edb6c2bf039abc9fe1b30537eaa088aa3ba6bf18d`
+- Current release: Waindow 1.13.0 (131)
+- ZIP size: 7.49 MB (7,490,997 bytes)
+- SHA-256: `8a58855beca0414e4b722333847a434b1d0143ae4ecc613ffaa10a2d3ac8179b`
 
 ## First launch
 
