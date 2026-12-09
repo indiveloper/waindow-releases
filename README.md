@@ -73,9 +73,9 @@ of usage.
 
 - macOS 13.1 or later
 - Apple Silicon or Intel Mac
-- Current release: Waindow 1.15.0 (133)
-- ZIP size: 8.41 MB (8,408,242 bytes)
-- SHA-256: `db25b95d0557cd6b6bfb8d3b8503ddd3c25477e47aeddd2d5b2da61d1e257444`
+- Current release: Waindow 1.16.0 (134)
+- ZIP size: 8.49 MB (8,491,588 bytes)
+- SHA-256: `4d143bd9ae08e4fd842e535d2ab251394bd655f13b80e2784a24093e36c64fd8`
 
 ## First launch
 
